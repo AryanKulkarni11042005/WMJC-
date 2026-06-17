@@ -176,7 +176,9 @@ export default function AboutPage() {
                 "The student is admitted into an atmosphere of learning and encouragement by a process of interaction, which provides for sharing of information and exchange of ideas, thereby supporting the overall learning process."
               </p>
               <div className="flex items-center justify-center gap-4">
-                <div className="w-14 h-14 rounded-full bg-[#7F1D1D] flex items-center justify-center text-white font-heading font-bold text-lg">VP</div>
+                <div className="w-14 h-14 rounded-full bg-slate-200 overflow-hidden flex items-center justify-center">
+                  <img src="/images/principal.jpg" alt="Vice Principal" className="w-full h-full object-cover" />
+                </div>
                 <div>
                   <p className="font-body font-bold text-[#0F172A]">Vice Principal</p>
                   <p className="font-body text-slate-500 text-sm">Wamanrao Muranjan Junior College</p>
